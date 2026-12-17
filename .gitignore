@@ -1,0 +1,27 @@
+# Build output
+/dist/
+/kygmssh
+/installer/installer
+*.exe
+*.test
+__debug_bin*
+
+# Vaults: never commit one, even though they are encrypted
+*.vault
+*.vault.bak
+*.vault.lock
+.kygmssh-*.tmp
+
+# Test and coverage output
+*.out
+coverage.*
+
+# Editors and operating systems
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

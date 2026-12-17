@@ -1,0 +1,9 @@
+# Store text with LF line endings so scripts and code work on both Windows and Linux.
+* text=auto eol=lf
+
+# PowerShell scripts use Windows line endings.
+*.ps1 text eol=crlf
+
+# Never touch binary files.
+*.exe binary
+*.vault binary
