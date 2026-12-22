@@ -2,7 +2,28 @@
 
 Saved SSH logins in an encrypted vault. One program file, Windows and Linux.
 
-## Installing
+## Download
+
+Get the program from the [latest release](https://github.com/kygm/kygmssh/releases/latest), under
+**Assets**. You don't need to install Go or anything else.
+
+| System | File |
+|---|---|
+| Windows | `kygmssh.exe` |
+| Linux, most PCs (Intel/AMD) | `kygmssh-linux-amd64` |
+| Linux on 64-bit ARM, e.g. Raspberry Pi | `kygmssh-linux-arm64` |
+
+- **Windows:** double-click `kygmssh.exe`. If SmartScreen warns you (the program is unsigned),
+  click **More info**, then **Run anyway**.
+- **Linux:** in the download folder, run `chmod +x kygmssh-linux-amd64` once, then
+  `./kygmssh-linux-amd64`. On ARM, use the ARM file's name instead.
+
+To update, replace the file with the one from a newer release. To run `kygmssh` from any folder,
+put the file in a folder on your PATH, or build and install it as below.
+
+`SHA256SUMS.txt` in each release lists the files' checksums, if you want to check your download.
+
+## Installing from source
 
 ### 1. Install Go
 
